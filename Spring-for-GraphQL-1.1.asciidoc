@@ -26,4 +26,4 @@ Support for configuring global `DataLoaderOptions` as a starting point for all b
 
 == Upgrade and Migration Notes
 
-* The `ThreadLocalAccessor` contract from 1.0 is no longer supported. The Micrometer `context-propagation` library provides an equivalent contract that needs to be implemented instead, see https://github.com/spring-projects/spring-graphql/issues/459[#459].
+The `ThreadLocalAccessor` contract from 1.0 is no longer supported. The Micrometer `context-propagation` library provides an equivalent contract that needs to be implemented instead, see https://github.com/spring-projects/spring-graphql/issues/459[#459].
