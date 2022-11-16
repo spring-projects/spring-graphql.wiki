@@ -9,13 +9,18 @@
 - Supported by starter in Spring Boot 3.0+
 
 
-=== Core
+=== New Features
 
 Several improvements for cases with input binding via `@Argument` method parameters, see https://github.com/spring-projects/spring-graphql/issues/516[#516], https://github.com/spring-projects/spring-graphql/issues/447[#447], https://github.com/spring-projects/spring-graphql/issues/449[#449], and https://github.com/spring-projects/spring-graphql/issues/s94[#394].
 
 Support for an https://docs.spring.io/spring-graphql/docs/current-SNAPSHOT/reference/html/#controllers-schema-mapping-argument-value[ArgumentValue] wrapper around an `@Argument`, or around a nested field of an `@Argument` annotated method parameter, as a means of checking whether an input value was provided but set to `null` or omitted from the input altogether; 
 
 Spring for GraphQL now uses the Micrometer https://github.com/micrometer-metrics/context-propagation#context-propagation-library[context propagation] library to propagate contextual information from the transport layer to controllers in the data fetching layer. This includes propagation of `ThreadLocal` values with a Spring MVC transport, and Reactor context with a WebFlux transport.
+
+`@BatchMapping` exposes a `maxBatchSize` that's set on the `DataLoaderOptions` for the underlying `DataLoader`.
+
+Support for configuring global `DataLoaderOptions` as a starting point for all batch loader registrations via `DefaultBatchLoaderRegistry` constructor argument.
+
 
 
 
