@@ -1,0 +1,21 @@
+== What's New in Spring for GraphQL 1.1
+
+=== JDK 17+ and Jakarta EE 9+ Baseline
+
+- The framework codebase is on Java 17 source code level.
+- Migrated from `javax` to `jakarta` namespace for Servlet 5+, HTTP and WebSocket handlers, Validation 3.0, and JPA 3.0; see also Spring Boot 3.0 https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Release-Notes[release notes]
+- GraphQL Java 19
+- Spring Data 2022.0.0, for using QueryDSL or Query by Example
+- Supported by starter in Spring Boot 3.0+
+
+
+=== Core
+
+Spring for GraphQL now uses the Micrometer https://github.com/micrometer-metrics/context-propagation#context-propagation-library[context propagation] library to propagate contextual information from the transport layer to controllers in the data fetching layer. This includes propagation of `ThreadLocal` values with a Spring MVC transport, and Reactor context with a WebFlux transport.
+
+
+
+
+== Upgrade and Migration Notes
+
+* The `ThreadLocalAccessor` contract from 1.0 is no longer supported. Please, re-implement it as the `ThreadLocalAccessor` contract from the Micrometer `context-propagation` library, which is very similar. See also https://github.com/spring-projects/spring-graphql/issues/459[#459]
