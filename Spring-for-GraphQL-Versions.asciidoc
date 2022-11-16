@@ -8,3 +8,7 @@ _This document describes new features, noteworthy changes, and provides guidance
 For more details on supported versions and JDK version ranges, please see the https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions[Spring Framework Versions]. We generally adhere to the same baseline as the underlying Spring Framework feature branch.
 
 For support and EOL dates, check the https://spring.io/projects/spring-graphql#support[Support] page.
+
+= What's New and Migration Notes
+
+* Version https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.1[1.1]
