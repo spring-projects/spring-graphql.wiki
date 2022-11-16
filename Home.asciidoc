@@ -1,10 +1,3 @@
-== Supported Versions
-Spring for GraphQL 1.0 is the currently actively maintained version.
-See the https://spring.io/projects/spring-graphql#support[support page] for further details and EOL dates.
+This Wiki complements the [Spring Framework reference](https://docs.spring.io/spring-graphql/docs/current/reference/html/) with information that is independent of release cadence, or provides a summary across versions.
 
-
-
-== Release Notes
-See the following release notes for upgrade instructions and _new and noteworthy_ features:
-
-- link:Spring-for-GraphQL-1.1-Release-Notes[v1.1 (preview)]
+Choose a topic from menu on the right, or expand the list of all Pages.
