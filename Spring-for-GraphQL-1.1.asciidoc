@@ -11,11 +11,27 @@
 
 === New Features
 
+=== Argument binding
+
 Several improvements for cases with input binding via `@Argument` method parameters, see https://github.com/spring-projects/spring-graphql/issues/516[#516], https://github.com/spring-projects/spring-graphql/issues/447[#447], https://github.com/spring-projects/spring-graphql/issues/449[#449], and https://github.com/spring-projects/spring-graphql/issues/s94[#394].
 
 Support for an https://docs.spring.io/spring-graphql/docs/current-SNAPSHOT/reference/html/#controllers-schema-mapping-argument-value[ArgumentValue] wrapper around an `@Argument`, or around a nested field of an `@Argument` annotated method parameter, as a means of checking whether an input value was provided but set to `null` or omitted from the input altogether; 
 
+==== Observability
+
+The metrics instrumentation in Spring Boot 2.7.x has been removed in favor of direct instrumentation in Spring for GraphQL with the new https://micrometer.io/docs/observation[Micrometer Observation API]. The new `GraphQlObservationInstrumentation` can be configured on the `GraphQlSource` builder in your application (this is auto-configured for you in Spring Boot).
+
+This instrumentation publishes a observation named `"graphql.request"` for the entire request and `"graphql.datafetcher"` observations for each non-trivial data fetching operation happening within the request.
+
 Spring for GraphQL now uses the Micrometer https://github.com/micrometer-metrics/context-propagation#context-propagation-library[context propagation] library to propagate contextual information from the transport layer to controllers in the data fetching layer. This includes propagation of `ThreadLocal` values with a Spring MVC transport, and Reactor context with a WebFlux transport.
+
+
+==== AOT and GraalVM Native
+
+You can now compile your application to a native binary thanks to GraalVM. We are now applying a `SchemaMappingBeanFactoryInitializationAotProcessor` during the AOT phase that detects all the relevant types in your Controller method signatures and register them with GraalVM for reflection or proxying, when needed. You can learn more about https://docs.spring.io/spring-boot/docs/3.0.0-SNAPSHOT/reference/html/native-image.html#native-image[the native image setup in the Spring Boot docs] and also about the https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-with-GraalVM[known limitations].
+
+
+==== Other improvements
 
 `@BatchMapping` exposes a `maxBatchSize` that's set on the `DataLoaderOptions` for the underlying `DataLoader`.
 
