@@ -11,4 +11,4 @@ For support and EOL dates, check the https://spring.io/projects/spring-graphql#s
 
 = What's New and Migration Notes
 
-* Version https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.1[1.1]
+* https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.1[Version 1.1]
