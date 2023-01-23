@@ -9,5 +9,5 @@ Validation via `@Validated` on method parameter is now supported as an alternati
 
 == Upgrade and Migration Notes
 
-`@Argument Map<String, Object>` no longer returns the full arguments map, and instead now always returns the raw argument value, matching either to the name specified in the annotation, or to the parameter name. For access to the full arguments map, please use `@Arguments Map<String, Object>` or `DataFetchingEnvironment#getArguments`ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss.
+`@Argument Map<String, Object>` no longer returns the full arguments map, and instead now always returns the raw argument value, matching either to the name specified in the annotation, or to the parameter name. For access to the full arguments map, please use `@Arguments Map<String, Object>` or `DataFetchingEnvironment#getArguments`.
 
