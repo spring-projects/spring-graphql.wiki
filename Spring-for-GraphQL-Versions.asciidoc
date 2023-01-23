@@ -2,6 +2,7 @@ _This document describes new features, noteworthy changes, and provides guidance
 
 # Supported Versions
 
+* 1.2.x is due in May, 2023, based on and GraphQL Java 20.
 * 1.1.x is the next production line (GA as of November, 2022) based on Java 17, Spring Framework 6, and GraphQL Java 19, for use with Boot 3.0+; six months after 1.0, this release aims to provide an upgrade path to Spring Framework 6 along with AOT/native support.
 * 1.0.x is the project's first production release (GA as of May 2022) based on Java 8, Spring Framework 5.3, and GraphQL Java 18, for use with Boot 2.7+; this branch provides support for applications on JDK 8-17.
 
@@ -11,4 +12,5 @@ For support and EOL dates, check the https://spring.io/projects/spring-graphql#s
 
 = What's New and Migration Notes
 
+* https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.2[Version 1.2] (under development)
 * https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.1[Version 1.1]
