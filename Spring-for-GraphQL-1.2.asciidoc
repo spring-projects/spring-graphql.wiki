@@ -2,6 +2,19 @@
 
 === New Features
 
+==== Pagination Support 
+
+First-class support for pagination, seamlessly adapting Spring Data pagination to the GraphQL https://relay.dev/graphql/connections.htm[Cursor Connection specification], including support for the latest https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.0-%28Ullman%29-Release-Notes#new-and-noteworthy[Scroll API], new in Spring Data 2023.01. To learn more, start with the section on https://docs.spring.io/spring-graphql/docs/1.2.0/reference/html/#execution.pagination[Pagination] in the reference documentation, and follow links to other sections.
+
+==== Schema Mapping Checks
+
+You can enable inspection of GraphQL schema mappings on startup to detect schema fields with neither a `DataFetcher` nor a corresponding Java object property, and likewise to detect controller methods and `DataFetcher` registrations to non-existing fields. See the section on https://docs.spring.io/spring-graphql/docs/1.2.0/reference/html/#execution.graphqlsource.schema-mapping-inspection[Schema Mappings Inpsection] in the reference documentation.
+
+
+==== Annotated Exception Handling
+
+You can now handle exceptions from `@SchemaMapping` controller methods via `@GraphQlExceptionHandler` annotated handler methods declared and apply either locally in the controller, or in a `@ControllerAdvice`. For more, see the section on https://docs.spring.io/spring-graphql/docs/1.2.0/reference/html/#controllers.exception-handler[@GraphQlExceptionHandler] in the reference documentation.
+
 ==== `@Validated` on method parameter
 
 Validation via `@Validated` on method parameter is now supported as an alternative to `@Valid` if you need to specify validation groups for a specific parameter. Alternatively, `@Validated` can also be declared on the method or on the class level.
