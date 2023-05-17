@@ -2,20 +2,35 @@
 
 === New Features
 
-==== Pagination Support 
+==== Pagination and Sorting 
 
 First-class support for pagination, seamlessly adapting Spring Data pagination to the GraphQL https://relay.dev/graphql/connections.htm[Cursor Connection specification], including support for the latest https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.0-%28Ullman%29-Release-Notes#new-and-noteworthy[Scroll API], new in Spring Data 2023.01. To learn more, start with the section on https://docs.spring.io/spring-graphql/docs/1.2.0/reference/html/#execution.pagination[Pagination] in the reference documentation, and follow links to other sections.
 
-==== Schema Mapping Checks
+==== Querydsl and QBE Pagination
+
+The Querydsl and Query by Example built-in data fetchers now support pagination. The https://docs.spring.io/spring-graphql/docs/current/reference/html/#data[Data Integration] section of the reference documentation has been updated accordingly.
+
+==== Schema Mapping Checks on Startup
 
 You can enable inspection of GraphQL schema mappings on startup to detect schema fields with neither a `DataFetcher` nor a corresponding Java object property, and likewise to detect controller methods and `DataFetcher` registrations to non-existing fields. See the section on https://docs.spring.io/spring-graphql/docs/1.2.0/reference/html/#execution.graphqlsource.schema-mapping-inspection[Schema Mappings Inpsection] in the reference documentation.
-
 
 ==== Annotated Exception Handling
 
 You can now handle exceptions from `@SchemaMapping` controller methods via `@GraphQlExceptionHandler` annotated handler methods declared and apply either locally in the controller, or in a `@ControllerAdvice`. For more, see the section on https://docs.spring.io/spring-graphql/docs/1.2.0/reference/html/#controllers.exception-handler[@GraphQlExceptionHandler] in the reference documentation.
 
-==== `@Validated` on method parameter
+==== Single Argument Input Types with Querydsl and QBE
+
+For requests with a single argument that is a GraphQL input type, you can now use an example object that is the direct equivalent of the GraphQL input type, and does not need an artificial wrapper around it. See issue https://github.com/spring-projects/spring-graphql/issues/216[#216].
+
+==== Custom Argument Resolvers
+
+You can now configure a custom `HandlerMethodArgumentResolver` on `AnnotatedControllerConfigurer`.
+
+==== Argument Binding via Direct Fields
+
+You can now configure `@ArgumentBinding` to fall back on direct field access through an option on `AnnotatedControllerConfigurer`.
+
+==== Validation with Groups
 
 Validation via `@Validated` on method parameter is now supported as an alternative to `@Valid` if you need to specify validation groups for a specific parameter. Alternatively, `@Validated` can also be declared on the method or on the class level.
 
