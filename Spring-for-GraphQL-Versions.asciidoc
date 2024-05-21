@@ -2,8 +2,8 @@ _This document describes new features, noteworthy changes, and provides guidance
 
 # Supported Versions
 
-* 1.3.x will be released in May-2024 with a Spring Boot 3.3 and GraphQL Java 22 baseline.
-* 1.2.x on May-2023 is the current production line for use with Boot 3.1 and GraphQL Java 20.
+* 1.3.x on May-2024 is the current production line for use with Boot 3.3 and a GraphQL Java 22 baseline.
+* 1.2.x on May-2023 is for use with Boot 3.1 and a GraphQL Java 20 baseline.
 * 1.1.x on Nov-2022 is the first release based on Spring Framework 6, Jakarta EE, and Java 17 for use with Boot 3.0+ and GraphQL Java 19.
 * 1.0.x on May-2022 is the first production release based on Spring Framework 5.3 and Java 8 for use with Boot 2.7+ and GraphQL Java 18.
 
@@ -13,5 +13,6 @@ For support and EOL dates, check the https://spring.io/projects/spring-graphql#s
 
 = What's New and Migration Notes
 
+* https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.3[Version 1.3]
 * https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.2[Version 1.2]
 * https://github.com/spring-projects/spring-graphql/wiki/Spring-for-GraphQL-1.1[Version 1.1]
