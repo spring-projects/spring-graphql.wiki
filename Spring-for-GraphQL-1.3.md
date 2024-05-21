@@ -36,15 +36,23 @@ Schema inspection reports mismatches between `@Argument` controller method param
 
 #### Authentication via WebSocket connection_init
 
-You can use built-in interceptors for authentication with GraphQL over WebSocket extracted from the payload of the `"connection_init"` message, and subsequently propagated to requests on the WebSocket connection. See [the reference](https://docs.spring.io/spring-graphql/reference/1.3-SNAPSHOT/transports.html#server.interception.websocket) for details.
+You can use built-in interceptors for authentication with GraphQL over WebSocket extracted from the payload of the `"connection_init"` message, and subsequently propagated to requests on the WebSocket connection. See [the reference](https://docs.spring.io/spring-graphql/reference/1.3-SNAPSHOT/transports.html#server.interception.websocket) and the [graphql-websocket-auth](https://github.com/rstoyanchev/graphql-websocket-auth) sample.
 
 #### WebSocket Keep-Alive
 
 Client and server WebSocket transports support sending PING messages at regular intervals if no other messages have been sent. On the server side, this is enabled through the Spring Boot property `spring.graphql.websocket.keep-alive`. On the client side, this is enabled through the client builder.
 
+#### Interceptors on WebSocketGraphQlTester
+
+`WebSocketGraphQlTester` support configuring interceptors, which can be used for example to specify authentication information through a `"connection_init"` payload.
+
 #### Jackson Codec for GraphQL Endpoint
 
 It is now possible to configure a Jackson codec for a GraphQL endpoint separate from the one used for HTTP and web endpoints. This can be important to render GraphQL responses as needed (e.g. with null values) without causing side effects for regular HTTP endpoints.
+
+#### Kotlin Flow Return Value
+
+Annotated controller methods can return Kotlin `Flow`.
 
 ## Other
 
