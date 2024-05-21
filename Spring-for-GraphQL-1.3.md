@@ -20,7 +20,7 @@ There is now support for GraphQL subscriptions over SSE with Spring MVC and WebF
 
 #### Apollo Federation
 
-There is now built-in support for federation. The `FederationSchemaFactory` assists with configuration and detects `@EntityMapping` controller methods to load federated entity types. For details see the [reference docs](https://docs.spring.io/spring-graphql/reference/1.3-SNAPSHOT/federation.html).
+There is now built-in support for federation. The `FederationSchemaFactory` assists with configuration and detects `@EntityMapping` controller methods to load federated entity types. For details see the [reference docs](https://docs.spring.io/spring-graphql/reference/1.3-SNAPSHOT/federation.html) and the updated [federation-jvm-spring-example](https://github.com/apollographql/federation-jvm-spring-example).
 
 #### Interface Field Mapping
 
@@ -46,5 +46,10 @@ Client and server WebSocket transports support sending PING messages at regular 
 
 It is now possible to configure a Jackson codec for a GraphQL endpoint separate from the one used for HTTP and web endpoints. This can be important to render GraphQL responses as needed (e.g. with null values) without causing side effects for regular HTTP endpoints.
 
+## Other
+
+#### Incremental Delivery
+
+GraphQL Java 22 provides experimental support for incremental delivery. To learn more see the [Working Group page](https://github.com/graphql/defer-stream-wg). To experiment, see the [spring-graphql-defer](https://github.com/felipe-gdr/spring-graphql-defer) sample.
 
 ## Upgrade and Migration Notes
