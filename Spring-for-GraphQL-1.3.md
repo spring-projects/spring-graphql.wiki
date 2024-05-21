@@ -59,5 +59,3 @@ Annotated controller methods can return Kotlin `Flow`.
 #### Incremental Delivery
 
 GraphQL Java 22 provides experimental support for incremental delivery. To learn more see the [Working Group page](https://github.com/graphql/defer-stream-wg). To experiment, see the [spring-graphql-defer](https://github.com/felipe-gdr/spring-graphql-defer) sample.
-
-## Upgrade and Migration Notes
