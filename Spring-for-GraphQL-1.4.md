@@ -6,6 +6,12 @@ _This is a preview of the Spring for GraphQL  1.4 release, scheduled for May 202
 
 Spring for GraphQL 1.4 now requires [GraphQL Java 23.0](https://github.com/graphql-java/graphql-java/releases/tag/v23.0) and [Java DataLoader 4.0.0](https://github.com/graphql-java/java-dataloader/releases/tag/v4.0.0).
 
+### `ArgumentValue<T>` deprecated
+
+`org.springframework.graphql.data.ArgumentValue` is now deprecated in favor of `org.springframework.graphql.FieldValue`, as a direct replacement. This does not alter the behavior of the original type. See the "FieldValue client support" section next for more information.
+
+
+
 ## New and Noteworthy
 
 
@@ -37,6 +43,10 @@ The Spring for GraphQL instrumentation creates Micrometer Observations for Graph
 
 This version adds a [new `"graphql.dataloader"` observation](https://docs.spring.io/spring-graphql/reference/1.4-SNAPSHOT/observability.html#observability.server.dataloader) that times data loading operations. With this change, recorded traces are much more precise as we clearly when the "N+1 problem" happens for a given GraphQL request.
 
-## Documentation improvements
+### `FieldValue<T>` client support
+
+In addition to the [existing server side support for binding values from the request as controller arguments](https://docs.spring.io/spring-graphql/reference/1.4-SNAPSHOT/controllers.html#controllers.schema-mapping.fieldvalue), this new version also supports [`FieldValue` on the client side for input objects and binding to client response entities](https://docs.spring.io/spring-graphql/reference/1.4-SNAPSHOT/client.html#client.fieldvalue).
+
+### Documentation improvements
 
 Our reference documentation now better explains when and how [local GraphQL contexts can be used in Spring applications](https://docs.spring.io/spring-graphql/reference/1.4-SNAPSHOT/controllers.html#controllers.schema-mapping.localcontext) with annotated controllers.
