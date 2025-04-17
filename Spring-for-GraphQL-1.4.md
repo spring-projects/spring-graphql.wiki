@@ -35,9 +35,13 @@ Also, our schema inspection feature now detects and reports federated entities n
 
 ### DataLoader observations
 
-The Spring for GraphQL instrumentation creates Micrometer Observations for GraphQL requests and `DataFetcher` operations. Some data fetching operations are relying on [batch loading calls](https://docs.spring.io/spring-graphql/reference/controllers.html#controllers.batch-mapping) to avoid the "N+1 problem". In previous generations, one would not see the difference between a "full" data fetching operation and one that simply delegates to `DataLoader` for loading efficiently entries in a batch operation.
+The Spring for GraphQL instrumentation creates Micrometer Observations for GraphQL requests and `DataFetcher` operations.
+Some data fetching operations are relying on [batch loading calls](https://docs.spring.io/spring-graphql/reference/controllers.html#controllers.batch-mapping) to avoid the "N+1 problem".
+In previous generations, one would not see the difference between a "full" data fetching operation and one that simply delegates to `DataLoader` for efficiently loading entries in a batch operation.
 
-This version adds a [new `"graphql.dataloader"` observation](https://docs.spring.io/spring-graphql/reference/1.4-SNAPSHOT/observability.html#observability.server.dataloader) that times data loading operations. With this change, recorded traces are much more precise as we clearly when the "N+1 problem" happens for a given GraphQL request.
+We have added a [new `"graphql.dataloader"` observation](https://docs.spring.io/spring-graphql/reference/1.4-SNAPSHOT/observability.html#observability.server.dataloader) that measures data loading operations.
+With this change, recorded traces are much more precise as we clearly see when the "N+1 problem" happens for a given GraphQL request: "N data fetching operations" vs. "a single batch loading operation".
+
 
 
 ### Documentation improvements
