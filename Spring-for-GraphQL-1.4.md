@@ -4,7 +4,7 @@ _This is a preview of the Spring for GraphQL  1.4 release, scheduled for May 202
 
 ### Baseline upgrades
 
-Spring for GraphQL 1.4 now requires [GraphQL Java 23.0](https://github.com/graphql-java/graphql-java/releases/tag/v23.0) and [Java DataLoader 4.0.0](https://github.com/graphql-java/java-dataloader/releases/tag/v4.0.0).
+Spring for GraphQL 1.4 now requires [GraphQL Java 24.0](https://github.com/graphql-java/graphql-java/releases/tag/v24.0) and [Java DataLoader 5.0.0](https://github.com/graphql-java/java-dataloader/releases/tag/v5.0.0).
 
 
 
