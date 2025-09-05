@@ -29,6 +29,13 @@ Please share your upgrade experience with us!
 
 This first milestone ships a few new features requested by the community.
 
+### Nullability checks during Schema Mapping Inspection
+
+Thanks to the broader support for null-safety features, we have improved the [Schema Mapping Inspector](https://docs.spring.io/spring-graphql/reference/2.0-SNAPSHOT/request-execution.html#execution.graphqlsource.schema-mapping-inspection). The inspection process will now look at the nullability information in the schema (`Book` vs. `Book!`) and compare that to the information it can find on `@Controller` methods and Class properties.
+
+This new feature is only available for Kotlin applications, or Java applications with JSpecify annotations.
+
+
 ### Flexible binding for input types
 
 Did you ever encounter type attributes in your GraphQL schema with a syntax that's not compatible with Java field names, or not aligned with your code style?
