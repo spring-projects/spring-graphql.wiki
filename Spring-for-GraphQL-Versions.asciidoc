@@ -9,7 +9,7 @@ _This document describes new features, noteworthy changes, and provides guidance
 
 |2.0.x
 |Nov 2025
-|TBD
+|25.0+
 |4.0.x
 
 |1.4.x
