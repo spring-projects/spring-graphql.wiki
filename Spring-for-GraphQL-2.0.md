@@ -76,3 +76,22 @@ This is supported thanks to a Jackson module and [documented in "Optional input"
 The DGS GraphQL client allows sending multiple queries in a single request with a dedicated contract.
 This is now possible with the `DgsGraphQlClient`, since you can chain multiple `request()` calls for a single request exchange.
 See [the reference documentation for more](https://docs.spring.io/spring-graphql/reference/2.0/client.html#client.dgsgraphqlclient).
+
+### Kotlin extensions for `GraphQlClient` and `GraphQlTester`
+
+Both `GraphQlClient` and `GraphQlTester` APIs use `ParameterizedType` as an argument because of Java's type erasure.
+This version adds new Kotlin extensions for such cases to get reified type parameters.
+
+For example this Java code:
+
+```java
+Project project = graphQlClient.document(document) 
+	.retrieveSync("project") 
+	.toEntity(Project.class); 
+```
+
+can become with Kotlin:
+
+```kotlin
+val project = graphQlClient.document(document).retrieveSync("project").toEntity<Project>()
+```
