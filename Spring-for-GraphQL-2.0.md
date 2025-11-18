@@ -1,5 +1,3 @@
-_This is a preview of the Spring for GraphQL 2.0 release, scheduled for November 2025._
-
 ## Upgrading From Spring for GraphQL 1.4
 
 ### Baseline upgrades
