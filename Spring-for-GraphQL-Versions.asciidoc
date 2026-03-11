@@ -10,7 +10,7 @@ _This document describes new features, noteworthy changes, and provides guidance
 |2.0.x
 |Nov 2025
 |25.0+
-|4.0.x
+|4.0.x - 4.1.x
 
 |1.4.x
 |May 2025
