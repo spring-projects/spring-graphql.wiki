@@ -7,6 +7,11 @@ _This document describes new features, noteworthy changes, and provides guidance
 |Generation |Release date |GraphQL Java baseline |Spring Boot support
 
 
+|2.1.x
+|Nov 2026 (tentative)
+|26.0+
+|4.2.x
+
 |2.0.x
 |Nov 2025
 |25.0+
