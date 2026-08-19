@@ -2,10 +2,7 @@
 
 ### Baseline upgrades
 
-Spring for GraphQL 2.0 now requires [Spring Framework 7.0](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes) and its baseline.
-
-Spring for GraphQL now requires graphql-java 25.0.
-This version brings interesting features, including a [complete support for request cancellation in the core engine](https://github.com/graphql-java/graphql-java/issues/3879) and partial nullness coverage for the public API.
+Spring for GraphQL 2.0 now requires [Spring Framework 7.0](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes) graphql-java 25.0 as a baseline. This new GraphQL Java version brings interesting features, including a [complete support for request cancellation in the core engine](https://github.com/graphql-java/graphql-java/issues/3879) and partial nullness coverage for the public API.
 
 We are following the lead of Spring Framework, as we've upgraded to Kotlin 2.2.0.
 Similarly, spring-graphql now picks Jackson 3.x as the default but still supports Jackson 2.x as a fallback option.
