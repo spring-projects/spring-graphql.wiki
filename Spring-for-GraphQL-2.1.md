@@ -12,7 +12,7 @@ The [GraphQL over HTTP specification](https://graphql.github.io/graphql-over-htt
 
 GraphQL supports three operation types (`QUERY`, `MUTATION`, `SUBSCRIPTION`), but some transport requests are considered idempotent and shouldn't accept `MUTATION` operations. We are now [enforcing which operation types are allowed](https://docs.spring.io/spring-graphql/reference/2.1-SNAPSHOT/request-execution.html#execution.operationtypes) at runtime, depending on protocol information.
 
-This behavior change unlocks the [support for HTTP GET requests](https://docs.spring.io/spring-graphql/reference/2.1-SNAPSHOT/transports.html#server.transports.http.get) on the server side.
+This behavior change unlocks the [support for HTTP GET requests](https://docs.spring.io/spring-graphql/reference/2.1-SNAPSHOT/transports.html#server.transports.http.get) and [the new HTTP QUERY](https://docs.spring.io/spring-graphql/reference/2.1-SNAPSHOT/transports.html#server.transports.http.query) on the server side.
 
 ### WebSocket resource management
 
